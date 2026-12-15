@@ -1,0 +1,50 @@
+title = "Notes on the treble staff"
+summary = "Name the note from where it sits."
+order = 1
+stage = "Start here"
+checked = "2026-12-14"
+
+[[source]]
+title = "Open Music Theory: Notation of Notes, Clefs, and Ledger Lines"
+url = "https://viva.pressbooks.pub/openmusictheory/chapter/notation-of-notes-clefs-and-ledger-lines/"
+
+[[source]]
+title = "The Open University: An Introduction to Music Theory"
+url = "https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory/content-section-9.1/?printable=1"
+
+[[step]]
+title = "The staff"
+text = "Music is written on five lines with four spaces between them. This is a staff. The sign at the start is the treble clef. It says which notes the lines and spaces hold."
+
+[[step]]
+title = "Find G"
+text = "With a treble clef, the second line from the bottom is G."
+figure = "treble:32"
+
+[[step]]
+title = "Step up to A, then B"
+text = "Each step up, from a line to a space or a space to a line, is the next letter. In the space above G is A."
+figure = "treble:33"
+
+[[step]]
+title = "Then C comes round again"
+text = "Music uses seven letters: A B C D E F G. After G comes A again. Middle C sits below the staff, on a short extra line called a ledger line."
+figure = "treble:28"
+
+[practice]
+generator = "treble-notes"
+
+[[practice.level]]
+name = "G A B"
+low = 32
+high = 34
+
+[[practice.level]]
+name = "Middle C to G"
+low = 28
+high = 32
+
+[[practice.level]]
+name = "Middle C to high A"
+low = 28
+high = 40

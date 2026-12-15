@@ -1,0 +1,43 @@
+title = "How long notes and rests last"
+summary = "Whole, half, quarter and eighth."
+order = 2
+stage = "Next step"
+checked = "2026-12-14"
+
+[[source]]
+title = "Open Music Theory: Notating Rhythm"
+url = "https://viva.pressbooks.pub/openmusictheory/chapter/notating-rhythm/"
+
+[[source]]
+title = "Open Music Theory: Simple Meter and Time Signatures"
+url = "https://viva.pressbooks.pub/openmusictheory/chapter/simple-meter-and-time-signatures/"
+
+[[step]]
+title = "The beat"
+text = "A beat is a steady count, like a clock ticking. In 4/4 time there are four beats in each bar, and a quarter note lasts one beat."
+figure = "note:2"
+
+[[step]]
+title = "Longer notes"
+text = "A half note lasts two beats. A whole note lasts four."
+figure = "note:4"
+
+[[step]]
+title = "A shorter note"
+text = "An eighth note lasts half a beat, so two of them fit in one beat. It has a flag on its stem."
+figure = "note:1"
+
+[[step]]
+title = "Rests are silence"
+text = "Every note length has a rest of the same length. A whole rest hangs down from a line. A half rest sits on top of a line."
+figure = "rest:4"
+
+[practice]
+generator = "note-values"
+
+[[practice.level]]
+name = "Notes"
+
+[[practice.level]]
+name = "Notes and rests"
+more = true
