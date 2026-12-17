@@ -1,7 +1,7 @@
 title = "Notes on the treble staff"
 summary = "Name the note from where it sits."
-order = 1
-stage = "Start here"
+order = 3
+stage = "Next step"
 checked = "2026-12-14"
 
 [[source]]
@@ -12,19 +12,46 @@ url = "https://viva.pressbooks.pub/openmusictheory/chapter/notation-of-notes-cle
 title = "The Open University: An Introduction to Music Theory"
 url = "https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory/content-section-9.1/?printable=1"
 
+[[source]]
+title = "Wikipedia: Staff (music)"
+url = "https://en.wikipedia.org/wiki/Staff_(music)"
+
 [[step]]
 title = "The staff"
 text = "Music is written on five lines with four spaces between them. This is a staff. The sign at the start is the treble clef. It says which notes the lines and spaces hold."
+
+
+[step.check]
+prompt = "How many lines does a staff have?"
+answer = "5"
+wrong = ["4", "6", "7"]
+why = "A staff has five lines with four spaces between them."
 
 [[step]]
 title = "Find G"
 text = "With a treble clef, the second line from the bottom is G."
 figure = "treble:32"
 
+
+[step.check]
+kind = "type"
+prompt = "With a treble clef, which note is on the second line from the bottom?"
+answer = "G"
+why = "The treble clef is also called the G clef. It marks the second line as G."
+figure = "treble:32"
+
 [[step]]
 title = "Step up to A, then B"
 text = "Each step up, from a line to a space or a space to a line, is the next letter. In the space above G is A."
 figure = "treble:33"
+
+
+[step.check]
+prompt = "This note is one step above A. What is it?"
+answer = "B"
+wrong = ["C", "G", "A"]
+why = "Each step up is the next letter: G, A, B."
+figure = "treble:34"
 
 [[step]]
 title = "Then C comes round again"

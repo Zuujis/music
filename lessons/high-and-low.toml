@@ -1,0 +1,109 @@
+title = "High and low notes"
+summary = "Higher notes sit higher on the staff."
+order = 2
+stage = "Start here"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Staff (music)"
+url = "https://en.wikipedia.org/wiki/Staff_(music)"
+
+[[source]]
+title = "Wikipedia: Musical note"
+url = "https://en.wikipedia.org/wiki/Musical_note"
+
+[[step]]
+title = "Five lines"
+text = "Music is written on a staff: five lines with spaces between them. Each note sits on a line or in a space."
+figure = "treble:31"
+
+[[step]]
+title = "Higher sounds, higher up"
+text = "Where a note sits shows how high or low it sounds. Notes that sound higher are written higher on the staff. This note is near the top."
+figure = "treble:38"
+
+[step.check]
+prompt = "One note sits near the top of the staff and one near the bottom. Which sounds higher?"
+answer = "The one near the top"
+wrong = ["The one near the bottom", "They sound the same"]
+why = "Higher notes are written higher on the staff."
+
+[[step]]
+title = "Middle C"
+text = "Middle C sits just below the treble staff, on a short extra line called a ledger line. Most common instruments can play it."
+figure = "treble:28"
+
+[step.check]
+prompt = "Where does middle C sit on the treble staff?"
+answer = "On a ledger line just below it"
+wrong = ["On the top line", "In the middle space", "Above the staff"]
+why = "Middle C has its own short line, one ledger line below the treble staff."
+
+[[step]]
+kind = "example"
+title = "Up and down"
+text = "Going up the staff, the letters go forward: C, D, E, F, G. Going down, they go backward: G, F, E, D, C."
+figure = "treble:29"
+
+[step.check]
+kind = "order"
+prompt = "Put these in order going down, highest first."
+items = ["G", "F", "E", "D", "C"]
+why = "Going down, the letters go backward."
+
+[[step]]
+kind = "fact"
+title = "Up means higher"
+text = "On a staff, higher-pitched notes are marked higher. How high or low a note sounds is called its pitch."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "A note moves up the staff. What happens to its sound?"
+answer = "It sounds higher"
+wrong = ["It sounds lower", "It gets louder", "It gets longer"]
+why = "Higher on the staff means higher in sound."
+
+[[practice.question]]
+prompt = "Which sounds lower?"
+answer = "A note below the staff"
+wrong = ["A note on the top line", "A note above the staff"]
+why = "Lower on the staff means lower in sound."
+figure = "treble:28"
+
+[[practice.question]]
+kind = "type"
+prompt = "How high or low a note sounds is called its ..."
+answer = "pitch"
+why = "Pitch is how high or low a note sounds."
+
+[[practice.question]]
+prompt = "What is the short extra line under the staff called?"
+answer = "A ledger line"
+wrong = ["A bar line", "A clef", "A staff"]
+why = "A ledger line adds room above or below the staff."
+
+[[practice.question]]
+prompt = "How many lines does a staff have?"
+answer = "5"
+wrong = ["4", "6", "7"]
+why = "A staff has five lines."
+
+[[practice.question]]
+kind = "type"
+prompt = "Going up from C, what note comes next?"
+answer = "D"
+why = "Going up, the letters go forward: C, D."
+
+[[practice.question]]
+kind = "type"
+prompt = "Going down from F, what note comes next?"
+answer = "E"
+why = "Going down, the letters go backward: F, E."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these in order going up, lowest first."
+items = ["C", "D", "E", "F", "G"]
+why = "Going up, the letters go forward."

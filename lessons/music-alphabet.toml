@@ -1,0 +1,98 @@
+title = "The music alphabet"
+summary = "Seven letters name every note, and then they start again."
+order = 1
+stage = "Start here"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Musical note"
+url = "https://en.wikipedia.org/wiki/Musical_note"
+
+[[step]]
+title = "Seven letters"
+text = "In English, notes are named with seven letters: A, B, C, D, E, F and G."
+
+[step.check]
+kind = "order"
+prompt = "Put these note names in order."
+items = ["A", "B", "C", "D", "E"]
+why = "The music alphabet goes A, B, C, D, E, F, G."
+
+[[step]]
+title = "Round again"
+text = "After G, the letters start again at A. So the notes go A B C D E F G, A B C D E F G, over and over."
+
+[step.check]
+kind = "type"
+prompt = "What note comes after G?"
+answer = "A"
+why = "After G the letters start again at A."
+
+[[step]]
+kind = "example"
+title = "On the staff"
+text = "Each line and each space of the staff has a note name. Going up one step, from a line to a space or a space to a line, gives the next letter. This note is G. The space just above it is A."
+figure = "treble:32"
+
+[step.check]
+prompt = "This note sits one step above G. What is it?"
+answer = "A"
+wrong = ["F", "B", "H"]
+why = "One step up from G is the next letter, and after G comes A."
+figure = "treble:33"
+
+[[step]]
+kind = "fact"
+title = "Many A's"
+text = "Notes with the same letter but higher or lower are told apart with a number. Middle C is called C4. The C above it is C5."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "How many letters name the notes?"
+answer = "7"
+wrong = ["5", "8", "12"]
+why = "A, B, C, D, E, F and G: seven letters."
+
+[[practice.question]]
+kind = "type"
+prompt = "What note comes after C?"
+answer = "D"
+why = "C, then D."
+
+[[practice.question]]
+kind = "type"
+prompt = "What note comes just before A?"
+answer = "G"
+why = "The letters go round: ... F, G, A."
+
+[[practice.question]]
+prompt = "In English, notes use the letters A to G. Which of these is not a note name?"
+answer = "K"
+wrong = ["E", "B", "F"]
+why = "Only A, B, C, D, E, F and G name notes in English."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these notes in order, going up."
+items = ["E", "F", "G", "A", "B"]
+why = "After G the letters start again at A."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these notes in order, going up."
+items = ["F", "G", "A", "B", "C"]
+why = "F, G, then round to A, B and C."
+
+[[practice.question]]
+prompt = "What note is two steps up from F?"
+answer = "A"
+wrong = ["H", "G", "B"]
+why = "One step up from F is G. One more step is A."
+
+[[practice.question]]
+prompt = "What is middle C called with its number?"
+answer = "C4"
+wrong = ["C1", "C8", "C0"]
+why = "Middle C is named C4."

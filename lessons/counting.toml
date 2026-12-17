@@ -1,6 +1,6 @@
 title = "Counting a bar of 4/4"
 summary = "Say where each note starts."
-order = 3
+order = 5
 stage = "Going further"
 checked = "2026-12-14"
 
@@ -12,6 +12,13 @@ url = "https://viva.pressbooks.pub/openmusictheory/chapter/simple-meter-and-time
 title = "Count to four"
 text = "Count the four beats of a bar as 1, 2, 3, 4. The first beat is called the downbeat and usually feels strongest."
 
+
+[step.check]
+prompt = "What is the first beat of a bar called?"
+answer = "The downbeat"
+wrong = ["The upbeat", "The rest", "The flag"]
+why = "The first beat is the downbeat, and it usually feels strongest."
+
 [[step]]
 title = "Halves are “and”"
 text = "Halfway between two beats we say “and”. In practice it is written &, so 1& is the “and” after 1."
@@ -20,6 +27,13 @@ figure = "note:1"
 [[step]]
 title = "Add up what came before"
 text = "To find where a note starts, add up everything before it. After one quarter note, the next note starts on 2. After a half note, it starts on 3."
+
+
+[step.check]
+prompt = "A bar starts with a half note. On which beat does the next note start?"
+answer = "3"
+wrong = ["2", "4", "1"]
+why = "A half note lasts two beats: 1 and 2. The next note starts on 3."
 
 [practice]
 generator = "count-bar"
